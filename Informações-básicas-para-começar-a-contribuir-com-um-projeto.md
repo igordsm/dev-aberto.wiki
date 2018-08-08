@@ -38,7 +38,7 @@ Uma vez aceito, o desenvolvedor pode começar a realizar as modficações deseja
 
 Para ambas as formas de contribuição, a empresa disponibiliza extensa documentação e suporte, bem como tutoriais e dicas de como testar e compilar as modificações realizadas pelo desenvolvedor antes de serem enviadas (por meio de Pull Requests no Github) ao repositório remoto. Existe também o fórum da JetBrains, com uma [seção dedicada ao PyCharm](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200379535-PyCharm), para discussões e dúvidas entre os desenvolvedores. Assim como o PyCharm, a empresa disponibiliza diversas outras ferramentas para outras finalidades e linguagens, a maioria com versões livres, que também pode ser modificadas.
 
-##Lua
+## Lua
 
 Lua é uma linguagem de programação desenvolvida por um time que consiste 
 Roberto Ierusalimschy, Waldemar Celes e Luiz Henrique de Figueiredo com o principal intuito de ser leve. Ela é patrocinada pela puc-rio mas também recebe doações de usuários. O time não aceita contribuições de código exteriores porém a comunidade fez várias adições que não são suportadas oficialmente  já que o código é open source e é fácil de ser compilado com um compilador de C.
