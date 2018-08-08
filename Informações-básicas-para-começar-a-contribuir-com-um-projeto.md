@@ -2,11 +2,11 @@
 
 ## 1 - Onde está o código fonte?
 
-O código fonte está disponível no Github.
+O código fonte está disponível no [Github](https://github.com/yhatt/marp).
 
 ## 2 - Qual a licença?
 
-A licença do çódigo é MIT.
+A licença do çódigo é [MIT](https://opensource.org/licenses/MIT).
 
 ## 3 - Existe documentação de desenvolvedor?
 
