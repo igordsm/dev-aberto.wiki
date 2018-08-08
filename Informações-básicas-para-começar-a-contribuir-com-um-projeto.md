@@ -8,7 +8,7 @@ Não há documentação específica, apenas alguns exemplos base para os usuári
 
 Por não apresentar documentação, o projeto não parece ser simples de modificar. No entanto, ele é desenvolvido em cima do framework Electro, portanto, pode ser uma facilidade para aqueles que já tem familiaridade com o projeto.
 
-Há um roadmap do projeto na Wiki do github. São aceitar contribuições externas pelo github através de Pull Requests, mas o dono do projeto já disse que não aceitará contribuições externas. O projeto é comandado por um desenvolvedor japonês chamdao Yuki Hattori, as decisões são tomadas por ele e somente ele contribui para o projeto.
+Há um roadmap do projeto na Wiki do github. O dono do projeto já disse que não aceitará contribuições externas, mesmo assim são feitas sugestões através dos Pull Requests. O projeto é comandado por um desenvolvedor japonês chamdao Yuki Hattori, as decisões são tomadas por ele e somente ele contribui para o projeto.
 
 Mesmo sendo o único contribuidor do projeto, são aceitos reports de erros e sugestões utilizando os issues do github e pull requests.
 
