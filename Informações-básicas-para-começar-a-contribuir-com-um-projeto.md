@@ -1,4 +1,4 @@
-Nessa seção, será detalhado o modelo de desenvolvimento de seis projetos diferentes: Lua, node.js, Pycharm, VSCode, Marp e Blender. Com isso, pode-se analisar as semelhanças e diferenças entre distintos projetos colaborativos de software.
+Nessa seção, será detalhado o modelo de desenvolvimento de seis projetos diferentes: Marp, Blender, PyCharm, Lua, VSCode e node.js. Com isso, pode-se analisar as semelhanças e diferenças entre distintos projetos colaborativos de software.
 
 ## Marp
 
