@@ -42,3 +42,12 @@ Para ambas as formas de contribuição, a empresa disponibiliza extensa document
 
 Lua é uma linguagem de programação desenvolvida por um time que consiste 
 Roberto Ierusalimschy, Waldemar Celes e Luiz Henrique de Figueiredo com o principal intuito de ser leve. Ela é patrocinada pela puc-rio mas também recebe doações de usuários. O time não aceita contribuições de código exteriores porém a comunidade fez várias adições que não são suportadas oficialmente  já que o código é open source e é fácil de ser compilado com um compilador de C.
+
+## VsCode
+
+VSCode é um editor de código fonte gratuito, desenvolvido pela Microsoft sendo "free and open-source", ou seja pode ser classificado em ambos, free software e open-source software. Seu código é mantido no GitHub (https://github.com/Microsoft/vscode), podendo ser editado, melhorado por quaisquer contribuidores por meio de "Pull Requests" ao serem aprovados pela equipe (selecionada pela Microsoft). Vale lembrar que ao enviar um PR você precisa aceitar um termo de que o seu trabalho, vulgo o código produzido, basicamente dizendo que você será considerado contribuidor pela sua parte do trabalho.
+Existe não apenas um roadmap público mas também um conjunto de páginas dedicadas a Project Management no GitHub (https://github.com/Microsoft/vscode/wiki/Roadmap), parece bastante organizado com várias secções detalhadas.
+Existe uma secção no GitHub dedicada aos issues a serem resolvidos (https://github.com/Microsoft/vscode/issues) no qual contribuidores externos podem criar novas issues, que poderão ser resolvidas por quaisquer usuários, ou fechadas, recebendo auxilio da equipe da Microsoft. Todos os membros participantes e contribuintes para o projeto podem ser encontrados na aba de contribuintes do repositório (https://github.com/Microsoft/vscode/graphs/contributors).
+O projeto VSCode é licenciado sob a licença MIT. Como indica o nome, a licença foi desenvolvida pelo MIT. Sendo uma licença bastante liberal ela basicamente permite que o usuário copie, modifique, distribua, venda etc, ou seja, faça muitas coisas com o software.
+O desenvolvedor fornece no próprio GitHub guias bastante compreensíveis (https://github.com/Microsoft/vscode/wiki/How-to-Contribute), com tutoriais de ambientação, instalação de software necessário para compilar, rodar e debugar.
+Basicamente quem mantém e é responsável pela administração geral do VSCode é a Microsoft, recrutando as pessoas que liderarão o projeto e investindo nele.
