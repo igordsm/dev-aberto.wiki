@@ -51,3 +51,18 @@ Existe uma secção no GitHub dedicada aos issues a serem resolvidos (https://gi
 O projeto VSCode é licenciado sob a licença MIT. Como indica o nome, a licença foi desenvolvida pelo MIT. Sendo uma licença bastante liberal ela basicamente permite que o usuário copie, modifique, distribua, venda etc, ou seja, faça muitas coisas com o software.
 O desenvolvedor fornece no próprio GitHub guias bastante compreensíveis (https://github.com/Microsoft/vscode/wiki/How-to-Contribute), com tutoriais de ambientação, instalação de software necessário para compilar, rodar e debugar.
 Basicamente quem mantém e é responsável pela administração geral do VSCode é a Microsoft, recrutando as pessoas que liderarão o projeto e investindo nele.
+
+## Nodejs
+
+Node.js é um interpretador de código javascript usado para desenvolver webpages dinâmicas em servidores, usando assim javascript fora do web browser.
+Possui o código aberto e seu código pode ser encontrado no Github (https://github.com/nodejs/node) na qual a licença adotada é a licença do MIT.
+Sua documentação está disponível no arquivo Readme do github e é bem completa sendo assim, fácil de ser estudado.
+Como sua documentação é bem estruturada e descritiva e seus arquivos estão bem organizados o node.js acaba sendo uma linguágem fácil de ser executada e modificada. seu código disponível no github também é muito bem comentado, sendo fácil assim de identificar e entender as funções do código.
+O projeto é comandado pelo node.js foundation que toma conta do desenvolvimento do código e disponibilização dele para o público.
+
+Não há um roadmap divulgados em seus sites. Mas a fundação mantém uma página de novidades e notícias sobre o node.js além de promover conferências todo ano para apresentar novidades e divulgar o sistema para o público.
+
+Contribuições externas são aceitas por meio de pull requests no github, na qual a equipe de desenvolvimento é encarregada de aceita-los ou não.
+Os membros do projeto são encontrados na documentação do github assim como seus emails para contato.
+
+O projeto arrecada doações de empresas grandes que utilizam o sistema, como IBM, Google, Intel, Microsoft e muitos outros. Não há uma declaração da fundação de como esse dinheiro é gasto, provavelmente deve ser gasto no desenvolvimento de melhorias para o framework.
